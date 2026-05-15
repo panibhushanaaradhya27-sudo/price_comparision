@@ -1,0 +1,53 @@
+product,brand,category,platform,original_price,selling_price,delivery_charge,rating,reviews,stock_status,product_url
+Samsung Galaxy S25,Samsung,Smartphones,Amazon,79999,74999,0,4.5,12400,In stock,https://www.amazon.in
+Samsung Galaxy S25,Samsung,Smartphones,Flipkart,79999,72999,0,4.4,8900,In stock,https://www.flipkart.com
+Samsung Galaxy S25,Samsung,Smartphones,Reliance Digital,79999,73999,0,4.6,5200,In stock,https://www.reliancedigital.in
+Samsung Galaxy S25,Samsung,Smartphones,Croma,79999,71999,0,4.3,3100,Limited,https://www.croma.com
+Apple iPhone 16,Apple,Smartphones,Amazon,79900,74900,0,4.7,18500,In stock,https://www.amazon.in
+Apple iPhone 16,Apple,Smartphones,Flipkart,79900,72990,0,4.6,14200,In stock,https://www.flipkart.com
+Apple iPhone 16,Apple,Smartphones,Tata Cliq,79900,73900,0,4.5,6800,In stock,https://www.tatacliq.com
+Google Pixel 9,Google,Smartphones,Amazon,79900,69900,0,4.4,8200,In stock,https://www.amazon.in
+Google Pixel 9,Google,Smartphones,Flipkart,79900,67990,0,4.3,5600,In stock,https://www.flipkart.com
+Google Pixel 9,Google,Smartphones,Croma,79900,65999,0,4.2,2400,Limited,https://www.croma.com
+Apple MacBook Air M3,Apple,Laptops,Amazon,99900,91900,0,4.8,12400,In stock,https://www.amazon.in
+Apple MacBook Air M3,Apple,Laptops,Flipkart,99900,89900,0,4.7,9800,In stock,https://www.flipkart.com
+Apple MacBook Air M3,Apple,Laptops,Reliance Digital,99900,92900,0,4.8,4200,In stock,https://www.reliancedigital.in
+Dell XPS 13,Dell,Laptops,Amazon,119990,104990,0,4.5,6100,In stock,https://www.amazon.in
+Dell XPS 13,Dell,Laptops,Flipkart,119990,102990,0,4.4,4800,In stock,https://www.flipkart.com
+Dell XPS 13,Dell,Laptops,Croma,119990,99990,0,4.3,2100,In stock,https://www.croma.com
+Apple Watch Series 10,Apple,Wearables,Amazon,38900,34900,0,4.7,16800,In stock,https://www.amazon.in
+Apple Watch Series 10,Apple,Wearables,Flipkart,38900,33490,0,4.6,12400,In stock,https://www.flipkart.com
+Apple Watch Series 10,Apple,Wearables,Myntra,38900,32900,0,4.5,7800,In stock,https://www.myntra.com
+Samsung Galaxy Watch 7,Samsung,Wearables,Amazon,27999,24999,0,4.4,9200,In stock,https://www.amazon.in
+Samsung Galaxy Watch 7,Samsung,Wearables,Flipkart,27999,23999,0,4.3,6800,In stock,https://www.flipkart.com
+Samsung Galaxy Watch 7,Samsung,Wearables,Reliance Digital,27999,25999,0,4.5,3200,In stock,https://www.reliancedigital.in
+Sony WH-1000XM5,Sony,Headphones,Amazon,34990,27990,0,4.7,11600,In stock,https://www.amazon.in
+Sony WH-1000XM5,Sony,Headphones,Flipkart,34990,26990,0,4.6,8400,In stock,https://www.flipkart.com
+Sony WH-1000XM5,Sony,Headphones,Croma,34990,25999,0,4.5,4200,In stock,https://www.croma.com
+Bose QuietComfort Ultra,Bose,Headphones,Amazon,32900,28900,0,4.6,8900,In stock,https://www.amazon.in
+Bose QuietComfort Ultra,Bose,Headphones,Flipkart,32900,27990,0,4.5,6200,In stock,https://www.flipkart.com
+Bose QuietComfort Ultra,Bose,Headphones,Tata Cliq,32900,29900,0,4.4,3100,In stock,https://www.tatacliq.com
+iPhone 16,Apple,Smartphones,Amazon,999,949,0,4.8,22100,In stock,https://www.amazon.com
+iPhone 16,Apple,Smartphones,Best Buy,999,929,0,4.8,17340,In stock,https://www.bestbuy.com
+iPhone 16,Apple,Smartphones,Walmart,999,939,9,4.6,11170,In stock,https://www.walmart.com
+Pixel 10 Pro,Google,Smartphones,Amazon,999,849,0,4.5,9820,In stock,https://www.amazon.com
+Pixel 10 Pro,Google,Smartphones,Best Buy,999,879,0,4.6,8600,In stock,https://www.bestbuy.com
+Pixel 10 Pro,Google,Smartphones,Walmart,999,829,15,4.3,6100,Limited,https://www.walmart.com
+MacBook Air 13,Apple,Laptops,Amazon,1199,1049,0,4.8,14880,In stock,https://www.amazon.com
+MacBook Air 13,Apple,Laptops,Best Buy,1199,999,0,4.8,16220,In stock,https://www.bestbuy.com
+MacBook Air 13,Apple,Laptops,Walmart,1199,1089,0,4.6,7240,In stock,https://www.walmart.com
+Dell XPS 13,Dell,Laptops,Amazon,1399,1199,0,4.5,7120,In stock,https://www.amazon.com
+Dell XPS 13,Dell,Laptops,Best Buy,1399,1249,0,4.6,6340,In stock,https://www.bestbuy.com
+Dell XPS 13,Dell,Laptops,Walmart,1399,1179,22,4.2,2740,Seller stock,https://www.walmart.com
+Apple Watch Series 11,Apple,Wearables,Amazon,429,389,0,4.7,19800,In stock,https://www.amazon.com
+Apple Watch Series 11,Apple,Wearables,Best Buy,429,379,0,4.8,14550,In stock,https://www.bestbuy.com
+Apple Watch Series 11,Apple,Wearables,Walmart,429,369,8,4.5,9210,Limited,https://www.walmart.com
+Galaxy Watch 8,Samsung,Wearables,Amazon,399,319,0,4.4,10420,In stock,https://www.amazon.com
+Galaxy Watch 8,Samsung,Wearables,Best Buy,399,329,0,4.5,9180,In stock,https://www.bestbuy.com
+Galaxy Watch 8,Samsung,Wearables,Walmart,399,309,10,4.2,5020,In stock,https://www.walmart.com
+Sony WH-1000XM6,Sony,Headphones,Amazon,449,399,0,4.7,13760,In stock,https://www.amazon.com
+Sony WH-1000XM6,Sony,Headphones,Best Buy,449,409,0,4.8,11980,In stock,https://www.bestbuy.com
+Sony WH-1000XM6,Sony,Headphones,Walmart,449,389,11,4.4,6810,Limited,https://www.walmart.com
+Bose QuietComfort Ultra,Bose,Headphones,Amazon,429,379,0,4.6,10540,In stock,https://www.amazon.com
+Bose QuietComfort Ultra,Bose,Headphones,Best Buy,429,399,0,4.7,9340,In stock,https://www.bestbuy.com
+Bose QuietComfort Ultra,Bose,Headphones,Walmart,429,369,13,4.3,4580,Seller stock,https://www.walmart.com

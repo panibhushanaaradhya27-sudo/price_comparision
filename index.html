@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PriceLens EDA</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <div class="brand">
+          <div class="brand-mark">PL</div>
+          <div>
+            <h1>PriceLens</h1>
+            <p>EDA powered shopping comparison</p>
+          </div>
+        </div>
+
+        <label class="field">
+          <span>Product</span>
+          <select id="productSelect"></select>
+        </label>
+
+        <label class="field">
+          <span>Category</span>
+          <select id="categorySelect"></select>
+        </label>
+
+        <label class="field">
+          <span>Sort offers by</span>
+          <select id="sortSelect">
+            <option value="score">Best value score</option>
+            <option value="finalPrice">Lowest final price</option>
+            <option value="rating">Highest rating</option>
+            <option value="discountPercent">Biggest discount</option>
+          </select>
+        </label>
+
+        <div class="weight-panel">
+          <div class="panel-title">Recommendation weights</div>
+          <label>
+            Price importance
+            <input id="priceWeight" type="range" min="30" max="80" value="55" />
+          </label>
+          <label>
+            Rating importance
+            <input id="ratingWeight" type="range" min="10" max="50" value="25" />
+          </label>
+          <label>
+            Review confidence
+            <input id="reviewWeight" type="range" min="5" max="30" value="15" />
+          </label>
+        </div>
+      </aside>
+
+      <main class="main">
+        <section class="topbar">
+          <div>
+            <p class="eyebrow">Live EDA Dashboard</p>
+            <h2 id="pageTitle">Find the best website to shop</h2>
+          </div>
+          <div class="search-wrap">
+            <span aria-hidden="true">⌕</span>
+            <input id="searchInput" type="search" placeholder="Search brand, platform, product" />
+          </div>
+        </section>
+
+        <section class="recommendation" id="recommendation"></section>
+
+        <section class="metrics-grid">
+          <article>
+            <span>Lowest final price</span>
+            <strong id="lowestPrice">$0</strong>
+          </article>
+          <article>
+            <span>Average discount</span>
+            <strong id="avgDiscount">0%</strong>
+          </article>
+          <article>
+            <span>Price difference</span>
+            <strong id="priceSpread">$0</strong>
+          </article>
+          <article>
+            <span>Best rated platform</span>
+            <strong id="bestRated">-</strong>
+          </article>
+        </section>
+
+        <section class="content-grid">
+          <article class="viz-panel">
+            <div class="section-heading">
+              <h3>Platform Price Comparison</h3>
+              <span id="chartSubtext"></span>
+            </div>
+            <div id="priceChart" class="bar-chart"></div>
+          </article>
+
+          <article class="viz-panel">
+            <div class="section-heading">
+              <h3>EDA Insights</h3>
+              <span>Automatically generated</span>
+            </div>
+            <ul id="insightList" class="insight-list"></ul>
+          </article>
+        </section>
+
+        <section id="dynamicChartsSection" class="dynamic-panel">
+          <div class="section-heading offers-heading">
+            <h3>Dynamic EDA Analysis</h3>
+            <span id="dynamicChartSubtitle">Connecting to Flask backend...</span>
+          </div>
+          <div class="backend-status" id="backendStatus">Checking backend on port 5001</div>
+          <div id="dynamicCharts" class="chart-gallery">
+            <div class="empty">Generating dynamic visualizations...</div>
+          </div>
+        </section>
+
+        <section>
+          <div class="section-heading offers-heading">
+            <h3>Compared Offers</h3>
+            <span id="offerCount">0 offers</span>
+          </div>
+          <div id="offersGrid" class="offers-grid"></div>
+        </section>
+
+      </main>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>

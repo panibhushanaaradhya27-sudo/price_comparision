@@ -1,0 +1,57 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Install Python Dependencies",
+      "type": "shell",
+      "command": ".venv/bin/pip install -r requirements.txt",
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Generate Python EDA Charts",
+      "type": "shell",
+      "command": ".venv/bin/python analysis/eda_price_comparison.py",
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Run Website Server",
+      "type": "shell",
+      "command": "python3 -m http.server 5173",
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "isBackground": true,
+      "problemMatcher": []
+    },
+    {
+      "label": "Run Flask Backend",
+      "type": "shell",
+      "command": ".venv/bin/python backend.py",
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "isBackground": true,
+      "problemMatcher": []
+    },
+    {
+      "label": "Run Full EDA Setup",
+      "dependsOrder": "sequence",
+      "dependsOn": [
+        "Install Python Dependencies",
+        "Generate Python EDA Charts",
+        "Run Website Server"
+      ],
+      "problemMatcher": []
+    }
+  ]
+}

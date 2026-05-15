@@ -1,0 +1,65 @@
+Price Comparison EDA Summary
+==============================
+Total offers analyzed: 52
+Products analyzed: 15
+Platforms compared: 8
+
+Best recommended offer:
+iPhone 16 on Amazon with value score 98.47
+
+Lowest final price:
+Galaxy Watch 8 on Walmart at INR 319.00
+
+Highest discount:
+Sony WH-1000XM5 on Croma at 25.70%
+
+Best rating signal:
+iPhone 16 on Amazon with 4.8 rating and 22100 reviews
+
+Platform summary:
+                  average_final_price  average_discount  average_rating  average_value_score
+platform                                                                                    
+Best Buy                       696.50             11.44            4.70                90.94
+Walmart                        695.00             13.98            4.39                85.61
+Amazon                       31706.47             11.63            4.61                74.63
+Myntra                       32900.00             15.42            4.50                70.17
+Tata Cliq                    51900.00              8.31            4.45                57.96
+Flipkart                     57704.22             13.61            4.49                57.59
+Reliance Digital             64299.33              7.22            4.63                52.03
+Croma                        65996.75             17.44            4.32                48.44
+
+Brand analysis:
+         average_price  average_rating  average_discount
+brand                                                   
+Apple         33604.89            4.68              9.91
+Sony          13697.83            4.62             17.00
+Bose          14658.33            4.52             11.47
+Dell          51936.50            4.42             14.01
+Samsung       36996.00            4.41             12.48
+Google        34410.17            4.38             14.81
+
+Seasonal discount analysis:
+season
+Black Friday      10.00
+Holiday            8.00
+Spring Sale        7.83
+New Year           6.67
+Fall Sale          5.50
+Back to School     3.83
+
+Potentially overpriced products:
+                product  platform  final_price  rating  value_score
+            Dell XPS 13  Flipkart       102990     4.4        30.71
+            Dell XPS 13     Croma        99990     4.3        29.85
+     Samsung Galaxy S25  Flipkart        72999     4.4        49.25
+     Samsung Galaxy S25     Croma        71999     4.3        45.24
+         Google Pixel 9    Amazon        69900     4.4        50.40
+         Google Pixel 9  Flipkart        67990     4.3        49.04
+         Google Pixel 9     Croma        65999     4.2        47.32
+Bose QuietComfort Ultra Tata Cliq        29900     4.4        67.96
+
+Recommendation logic:
+Value score = 55% price score + 30% rating score + 15% review score
+
+Dashboard note:
+Chart images are generated dynamically by backend.py and are not saved as static PNG files.
